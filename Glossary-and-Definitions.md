@@ -1,3 +1,4 @@
+# Glossary and Definitions
 **Authors:** Darnell Barnes
 
 AES-256: An encryption standard that uses a 256-bit key to protect sensitive data.
